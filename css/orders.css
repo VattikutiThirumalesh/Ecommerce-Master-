@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fafafa; color: #1d1d1d; font-family: 'Lato', sans-serif; }
+#ordersPage { max-width: 900px; margin: 0 auto; padding: 130px 20px 60px; }
+#ordersPage h1 { margin-bottom: 24px; font-family: Georgia, serif; }
+.orderCard, .noOrders { margin-bottom: 18px; padding: 22px; background: #fff; border-radius: 10px; box-shadow: 1px 2px 6px 2px #dbdbdb; }
+.orderHeading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.orderHeading h2 { margin: 0; font-size: 20px; }
+.status { padding: 6px 10px; border-radius: 20px; font-size: 13px; font-weight: 700; }
+.onTheWay { background: #fff0c2; color: #765400; }
+.delivered { background: #d9f5df; color: #176b2a; }
+.orderCard p { color: #555; line-height: 1.5; }
+.progress { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; text-align: center; font-size: 13px; }
+.progress span { padding-top: 8px; border-top: 3px solid #d8d8d8; color: #888; }
+.progress span.active { border-color: #037a7a; color: #037a7a; font-weight: 700; }
+.noOrders { text-align: center; padding: 50px 20px; }.noOrders a { color: #037a7a; font-weight: 700; }
+@media (max-width: 600px) { #ordersPage { padding: 105px 14px 40px; } .orderHeading { align-items: flex-start; flex-direction: column; } }

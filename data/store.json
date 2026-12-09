@@ -1,0 +1,915 @@
+{
+  "products": [
+    {
+      "id": "premium-1",
+      "name": "Rare Rabbit Black T-Shirt",
+      "brand": "Rare Rabbit",
+      "category": "T-Shirt",
+      "price": 1499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/11735074/pexels-photo-11735074.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-2",
+      "name": "Armani Exchange White T-Shirt",
+      "brand": "Armani Exchange",
+      "category": "T-Shirt",
+      "price": 1999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/18739741/pexels-photo-18739741.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-3",
+      "name": "Tommy Hilfiger Navy T-Shirt",
+      "brand": "Tommy Hilfiger",
+      "category": "T-Shirt",
+      "price": 2499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/8225750/pexels-photo-8225750.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-4",
+      "name": "Calvin Klein Red T-Shirt",
+      "brand": "Calvin Klein",
+      "category": "T-Shirt",
+      "price": 2999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/9985771/pexels-photo-9985771.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-5",
+      "name": "Hugo Boss Olive T-Shirt",
+      "brand": "Hugo Boss",
+      "category": "T-Shirt",
+      "price": 3499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/9225880/pexels-photo-9225880.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-6",
+      "name": "Lacoste Grey T-Shirt",
+      "brand": "Lacoste",
+      "category": "T-Shirt",
+      "price": 3999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/21849352/pexels-photo-21849352.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-7",
+      "name": "Levi's Blue T-Shirt",
+      "brand": "Levi's",
+      "category": "T-Shirt",
+      "price": 4499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/5995816/pexels-photo-5995816.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-8",
+      "name": "Puma Beige T-Shirt",
+      "brand": "Puma",
+      "category": "T-Shirt",
+      "price": 4999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/4646580/pexels-photo-4646580.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-9",
+      "name": "Adidas Maroon T-Shirt",
+      "brand": "Adidas",
+      "category": "T-Shirt",
+      "price": 5499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/32963961/pexels-photo-32963961.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-10",
+      "name": "U.S. Polo Assn. Mustard T-Shirt",
+      "brand": "U.S. Polo Assn.",
+      "category": "T-Shirt",
+      "price": 5999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/40941965/pexels-photo-40941965.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-11",
+      "name": "Rare Rabbit Black Oversized T-Shirt",
+      "brand": "Rare Rabbit",
+      "category": "Oversized T-Shirt",
+      "price": 6499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/8089961/pexels-photo-8089961.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-12",
+      "name": "Armani Exchange White Oversized T-Shirt",
+      "brand": "Armani Exchange",
+      "category": "Oversized T-Shirt",
+      "price": 6999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/32963962/pexels-photo-32963962.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-13",
+      "name": "Tommy Hilfiger Navy Oversized T-Shirt",
+      "brand": "Tommy Hilfiger",
+      "category": "Oversized T-Shirt",
+      "price": 1499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/2451200/pexels-photo-2451200.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-14",
+      "name": "Calvin Klein Grey Oversized T-Shirt",
+      "brand": "Calvin Klein",
+      "category": "Oversized T-Shirt",
+      "price": 1999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/8672062/pexels-photo-8672062.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-15",
+      "name": "Hugo Boss Graphic Oversized T-Shirt",
+      "brand": "Hugo Boss",
+      "category": "Oversized T-Shirt",
+      "price": 2499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/9007809/pexels-photo-9007809.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-16",
+      "name": "Lacoste White Polo T-Shirt",
+      "brand": "Lacoste",
+      "category": "Polo T-Shirt",
+      "price": 2999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/5697197/pexels-photo-5697197.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-17",
+      "name": "Levi's Black Polo T-Shirt",
+      "brand": "Levi's",
+      "category": "Polo T-Shirt",
+      "price": 3499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/6214300/pexels-photo-6214300.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-18",
+      "name": "Puma Navy Polo T-Shirt",
+      "brand": "Puma",
+      "category": "Polo T-Shirt",
+      "price": 3999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/8684827/pexels-photo-8684827.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-19",
+      "name": "Adidas Olive Polo T-Shirt",
+      "brand": "Adidas",
+      "category": "Polo T-Shirt",
+      "price": 4499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/6616649/pexels-photo-6616649.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-20",
+      "name": "U.S. Polo Assn. Beige Polo T-Shirt",
+      "brand": "U.S. Polo Assn.",
+      "category": "Polo T-Shirt",
+      "price": 4999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/5329442/pexels-photo-5329442.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-21",
+      "name": "Rare Rabbit Checked Casual Shirt",
+      "brand": "Rare Rabbit",
+      "category": "Casual Shirt",
+      "price": 5499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/4880403/pexels-photo-4880403.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-22",
+      "name": "Armani Exchange Striped Casual Shirt",
+      "brand": "Armani Exchange",
+      "category": "Casual Shirt",
+      "price": 5999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/12975963/pexels-photo-12975963.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-23",
+      "name": "Tommy Hilfiger Linen Casual Shirt",
+      "brand": "Tommy Hilfiger",
+      "category": "Casual Shirt",
+      "price": 6499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/8559995/pexels-photo-8559995.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-24",
+      "name": "Calvin Klein Oxford Casual Shirt",
+      "brand": "Calvin Klein",
+      "category": "Casual Shirt",
+      "price": 6999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/23496711/pexels-photo-23496711.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-25",
+      "name": "Hugo Boss Blue Casual Shirt",
+      "brand": "Hugo Boss",
+      "category": "Casual Shirt",
+      "price": 1499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/34928792/pexels-photo-34928792.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-26",
+      "name": "Lacoste White Formal Shirt",
+      "brand": "Lacoste",
+      "category": "Formal Shirt",
+      "price": 1999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/23496703/pexels-photo-23496703.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-27",
+      "name": "Levi's Sky Blue Formal Shirt",
+      "brand": "Levi's",
+      "category": "Formal Shirt",
+      "price": 2499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/6070058/pexels-photo-6070058.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-28",
+      "name": "Puma Black Formal Shirt",
+      "brand": "Puma",
+      "category": "Formal Shirt",
+      "price": 2999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/4880411/pexels-photo-4880411.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-29",
+      "name": "Adidas Pink Formal Shirt",
+      "brand": "Adidas",
+      "category": "Formal Shirt",
+      "price": 3499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/5253873/pexels-photo-5253873.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-30",
+      "name": "U.S. Polo Assn. Grey Formal Shirt",
+      "brand": "U.S. Polo Assn.",
+      "category": "Formal Shirt",
+      "price": 3999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/10529038/pexels-photo-10529038.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-31",
+      "name": "Rare Rabbit Indigo Jeans",
+      "brand": "Rare Rabbit",
+      "category": "Jeans",
+      "price": 4499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/10133278/pexels-photo-10133278.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-32",
+      "name": "Armani Exchange Light Blue Jeans",
+      "brand": "Armani Exchange",
+      "category": "Jeans",
+      "price": 4999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/10133273/pexels-photo-10133273.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-33",
+      "name": "Tommy Hilfiger Black Jeans",
+      "brand": "Tommy Hilfiger",
+      "category": "Jeans",
+      "price": 5499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/16390573/pexels-photo-16390573.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-34",
+      "name": "Calvin Klein Stonewash Jeans",
+      "brand": "Calvin Klein",
+      "category": "Jeans",
+      "price": 5999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/1365363/pexels-photo-1365363.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-35",
+      "name": "Hugo Boss Dark Blue Jeans",
+      "brand": "Hugo Boss",
+      "category": "Jeans",
+      "price": 6499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/17720474/pexels-photo-17720474.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-36",
+      "name": "Lacoste Grey Jeans",
+      "brand": "Lacoste",
+      "category": "Jeans",
+      "price": 6999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/4546763/pexels-photo-4546763.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-37",
+      "name": "Levi's Slim Jeans",
+      "brand": "Levi's",
+      "category": "Jeans",
+      "price": 1499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/10133275/pexels-photo-10133275.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-38",
+      "name": "Puma Straight Jeans",
+      "brand": "Puma",
+      "category": "Jeans",
+      "price": 1999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/19203164/pexels-photo-19203164.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-39",
+      "name": "Adidas Relaxed Jeans",
+      "brand": "Adidas",
+      "category": "Jeans",
+      "price": 2499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/14840593/pexels-photo-14840593.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-40",
+      "name": "U.S. Polo Assn. Ripped Jeans",
+      "brand": "U.S. Polo Assn.",
+      "category": "Jeans",
+      "price": 2999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/6764133/pexels-photo-6764133.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-41",
+      "name": "Rare Rabbit Black Trousers",
+      "brand": "Rare Rabbit",
+      "category": "Trousers",
+      "price": 3499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/4109757/pexels-photo-4109757.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-42",
+      "name": "Armani Exchange Navy Trousers",
+      "brand": "Armani Exchange",
+      "category": "Trousers",
+      "price": 3999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/36195132/pexels-photo-36195132.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-43",
+      "name": "Tommy Hilfiger Grey Trousers",
+      "brand": "Tommy Hilfiger",
+      "category": "Trousers",
+      "price": 4499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/34851014/pexels-photo-34851014.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-44",
+      "name": "Calvin Klein Beige Trousers",
+      "brand": "Calvin Klein",
+      "category": "Trousers",
+      "price": 4999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/10216024/pexels-photo-10216024.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-45",
+      "name": "Hugo Boss Charcoal Trousers",
+      "brand": "Hugo Boss",
+      "category": "Trousers",
+      "price": 5499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/1082526/pexels-photo-1082526.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-46",
+      "name": "Lacoste Black Cargo Pants",
+      "brand": "Lacoste",
+      "category": "Cargo Pants",
+      "price": 5999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/6551385/pexels-photo-6551385.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-47",
+      "name": "Levi's Olive Cargo Pants",
+      "brand": "Levi's",
+      "category": "Cargo Pants",
+      "price": 6499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/7236120/pexels-photo-7236120.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-48",
+      "name": "Puma Khaki Cargo Pants",
+      "brand": "Puma",
+      "category": "Cargo Pants",
+      "price": 6999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/41345126/pexels-photo-41345126.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-49",
+      "name": "Adidas Brown Cargo Pants",
+      "brand": "Adidas",
+      "category": "Cargo Pants",
+      "price": 1499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/15564085/pexels-photo-15564085.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-50",
+      "name": "U.S. Polo Assn. Stone Cargo Pants",
+      "brand": "U.S. Polo Assn.",
+      "category": "Cargo Pants",
+      "price": 1999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/30257619/pexels-photo-30257619.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-51",
+      "name": "Rare Rabbit Black Hoodie",
+      "brand": "Rare Rabbit",
+      "category": "Hoodie",
+      "price": 2499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/5319493/pexels-photo-5319493.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-52",
+      "name": "Armani Exchange Grey Hoodie",
+      "brand": "Armani Exchange",
+      "category": "Hoodie",
+      "price": 2999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/5785893/pexels-photo-5785893.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-53",
+      "name": "Tommy Hilfiger Navy Hoodie",
+      "brand": "Tommy Hilfiger",
+      "category": "Hoodie",
+      "price": 3499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/11340657/pexels-photo-11340657.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-54",
+      "name": "Calvin Klein Cream Hoodie",
+      "brand": "Calvin Klein",
+      "category": "Hoodie",
+      "price": 3999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/1634839/pexels-photo-1634839.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-55",
+      "name": "Hugo Boss Olive Hoodie",
+      "brand": "Hugo Boss",
+      "category": "Hoodie",
+      "price": 4499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/30257616/pexels-photo-30257616.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-56",
+      "name": "Lacoste Brown Hoodie",
+      "brand": "Lacoste",
+      "category": "Hoodie",
+      "price": 4999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/35762583/pexels-photo-35762583.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-57",
+      "name": "Levi's White Hoodie",
+      "brand": "Levi's",
+      "category": "Hoodie",
+      "price": 5499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/5319513/pexels-photo-5319513.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-58",
+      "name": "Puma Blue Hoodie",
+      "brand": "Puma",
+      "category": "Hoodie",
+      "price": 5999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/5840463/pexels-photo-5840463.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-59",
+      "name": "Adidas Burgundy Hoodie",
+      "brand": "Adidas",
+      "category": "Hoodie",
+      "price": 6499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/5257644/pexels-photo-5257644.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-60",
+      "name": "U.S. Polo Assn. Charcoal Hoodie",
+      "brand": "U.S. Polo Assn.",
+      "category": "Hoodie",
+      "price": 6999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/19359151/pexels-photo-19359151.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-61",
+      "name": "Rare Rabbit Black Sweatshirt",
+      "brand": "Rare Rabbit",
+      "category": "Sweatshirt",
+      "price": 1499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/35145903/pexels-photo-35145903.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-62",
+      "name": "Armani Exchange Grey Sweatshirt",
+      "brand": "Armani Exchange",
+      "category": "Sweatshirt",
+      "price": 1999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/7880265/pexels-photo-7880265.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-63",
+      "name": "Tommy Hilfiger Navy Sweatshirt",
+      "brand": "Tommy Hilfiger",
+      "category": "Sweatshirt",
+      "price": 2499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/9929125/pexels-photo-9929125.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-64",
+      "name": "Calvin Klein Cream Sweatshirt",
+      "brand": "Calvin Klein",
+      "category": "Sweatshirt",
+      "price": 2999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/11160570/pexels-photo-11160570.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-65",
+      "name": "Hugo Boss Burgundy Sweatshirt",
+      "brand": "Hugo Boss",
+      "category": "Sweatshirt",
+      "price": 3499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/9929113/pexels-photo-9929113.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-66",
+      "name": "Lacoste Black Jacket",
+      "brand": "Lacoste",
+      "category": "Jacket",
+      "price": 3999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/19084527/pexels-photo-19084527.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-67",
+      "name": "Levi's Brown Jacket",
+      "brand": "Levi's",
+      "category": "Jacket",
+      "price": 4499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/7270003/pexels-photo-7270003.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-68",
+      "name": "Puma Tan Jacket",
+      "brand": "Puma",
+      "category": "Jacket",
+      "price": 4999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/7446932/pexels-photo-7446932.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-69",
+      "name": "Adidas Navy Jacket",
+      "brand": "Adidas",
+      "category": "Jacket",
+      "price": 5499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/5793013/pexels-photo-5793013.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-70",
+      "name": "U.S. Polo Assn. Olive Jacket",
+      "brand": "U.S. Polo Assn.",
+      "category": "Jacket",
+      "price": 5999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/31190504/pexels-photo-31190504.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-71",
+      "name": "Rare Rabbit Grey Jacket",
+      "brand": "Rare Rabbit",
+      "category": "Jacket",
+      "price": 6499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/30627642/pexels-photo-30627642.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-72",
+      "name": "Armani Exchange Denim Jacket",
+      "brand": "Armani Exchange",
+      "category": "Jacket",
+      "price": 6999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/11218619/pexels-photo-11218619.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-73",
+      "name": "Tommy Hilfiger Suede Jacket",
+      "brand": "Tommy Hilfiger",
+      "category": "Jacket",
+      "price": 1499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/40293517/pexels-photo-40293517.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-74",
+      "name": "Calvin Klein Leather Jacket",
+      "brand": "Calvin Klein",
+      "category": "Jacket",
+      "price": 1999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/19736559/pexels-photo-19736559.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-75",
+      "name": "Hugo Boss Puffer Jacket",
+      "brand": "Hugo Boss",
+      "category": "Jacket",
+      "price": 2499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/20100622/pexels-photo-20100622.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-76",
+      "name": "Lacoste Black Shorts",
+      "brand": "Lacoste",
+      "category": "Shorts",
+      "price": 2999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/6627004/pexels-photo-6627004.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-77",
+      "name": "Levi's White Shorts",
+      "brand": "Levi's",
+      "category": "Shorts",
+      "price": 3499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/16966391/pexels-photo-16966391.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-78",
+      "name": "Puma Navy Shorts",
+      "brand": "Puma",
+      "category": "Shorts",
+      "price": 3999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/2897529/pexels-photo-2897529.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-79",
+      "name": "Adidas Khaki Shorts",
+      "brand": "Adidas",
+      "category": "Shorts",
+      "price": 4499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/15880276/pexels-photo-15880276.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-80",
+      "name": "U.S. Polo Assn. Olive Shorts",
+      "brand": "U.S. Polo Assn.",
+      "category": "Shorts",
+      "price": 4999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/15869823/pexels-photo-15869823.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-81",
+      "name": "Rare Rabbit Black American Casual",
+      "brand": "Rare Rabbit",
+      "category": "American Casual",
+      "price": 5499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/28452448/pexels-photo-28452448.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-82",
+      "name": "Armani Exchange White American Casual",
+      "brand": "Armani Exchange",
+      "category": "American Casual",
+      "price": 5999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/37050983/pexels-photo-37050983.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-83",
+      "name": "Tommy Hilfiger Navy American Casual",
+      "brand": "Tommy Hilfiger",
+      "category": "American Casual",
+      "price": 6499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/15870230/pexels-photo-15870230.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-84",
+      "name": "Calvin Klein Grey American Casual",
+      "brand": "Calvin Klein",
+      "category": "American Casual",
+      "price": 6999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/15870282/pexels-photo-15870282.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-85",
+      "name": "Hugo Boss Brown American Casual",
+      "brand": "Hugo Boss",
+      "category": "American Casual",
+      "price": 1499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/11673062/pexels-photo-11673062.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-86",
+      "name": "Lacoste Tan American Casual",
+      "brand": "Lacoste",
+      "category": "American Casual",
+      "price": 1999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/15396619/pexels-photo-15396619.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-87",
+      "name": "Levi's Olive American Casual",
+      "brand": "Levi's",
+      "category": "American Casual",
+      "price": 2499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/27721747/pexels-photo-27721747.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-88",
+      "name": "Puma Denim American Casual",
+      "brand": "Puma",
+      "category": "American Casual",
+      "price": 2999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/8126596/pexels-photo-8126596.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-89",
+      "name": "Adidas Red American Casual",
+      "brand": "Adidas",
+      "category": "American Casual",
+      "price": 3499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/16453877/pexels-photo-16453877.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-90",
+      "name": "U.S. Polo Assn. Blue American Casual",
+      "brand": "U.S. Polo Assn.",
+      "category": "American Casual",
+      "price": 3999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/16238583/pexels-photo-16238583.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-91",
+      "name": "Rare Rabbit White Sneakers",
+      "brand": "Rare Rabbit",
+      "category": "Sneakers",
+      "price": 4499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/1027130/pexels-photo-1027130.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-92",
+      "name": "Armani Exchange Black Sneakers",
+      "brand": "Armani Exchange",
+      "category": "Sneakers",
+      "price": 4999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/8117154/pexels-photo-8117154.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-93",
+      "name": "Tommy Hilfiger Red Sneakers",
+      "brand": "Tommy Hilfiger",
+      "category": "Sneakers",
+      "price": 5499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/11962269/pexels-photo-11962269.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-94",
+      "name": "Calvin Klein Blue Sneakers",
+      "brand": "Calvin Klein",
+      "category": "Sneakers",
+      "price": 5999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/12739976/pexels-photo-12739976.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-95",
+      "name": "Hugo Boss Green Sneakers",
+      "brand": "Hugo Boss",
+      "category": "Sneakers",
+      "price": 6499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/13560373/pexels-photo-13560373.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-96",
+      "name": "Lacoste Grey Sneakers",
+      "brand": "Lacoste",
+      "category": "Sneakers",
+      "price": 6999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/31172682/pexels-photo-31172682.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-97",
+      "name": "Levi's Cream Sneakers",
+      "brand": "Levi's",
+      "category": "Sneakers",
+      "price": 1499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/13450843/pexels-photo-13450843.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-98",
+      "name": "Puma High-top Sneakers",
+      "brand": "Puma",
+      "category": "Sneakers",
+      "price": 1999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/15229823/pexels-photo-15229823.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-99",
+      "name": "Adidas Canvas Sneakers",
+      "brand": "Adidas",
+      "category": "Sneakers",
+      "price": 2499,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/31064307/pexels-photo-31064307.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "premium-100",
+      "name": "U.S. Polo Assn. Running Sneakers",
+      "brand": "U.S. Polo Assn.",
+      "category": "Sneakers",
+      "price": 2999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/5037306/pexels-photo-5037306.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    }
+  ],
+  "orders": [],
+  "users": [
+    {
+      "id": "user-d7d7d58b-9788-4e2b-8a80-ca1ccc2ed0c2",
+      "name": "NIKHIL KONNIPATI",
+      "email": "nikhilkonnipati2007@outlook.com",
+      "provider": "email",
+      "passwordHash": "4b921177765db9c44ec92a935835a670:7f89298fb84b158dbdf3c9babbc812ac0f0a0fbe8ffca4403f46833c4b918901455e13aed6f55a30323968b5a71eac9b05c1b62f5cd21dd469e8bb6804c7f419",
+      "createdAt": "2026-12-08T20:47:09.573Z"
+    }
+  ]
+}

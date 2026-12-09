@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>My Profile | Rare Rabbit</title><link rel="stylesheet" href="css/profile.css"><link href="https://fonts.googleapis.com/css?family=Lato&display=swap" rel="stylesheet"></head>
+<body>
+  <div id="header"></div>
+  <main id="profilePage"><section class="profileHero"><label class="avatarPicker" for="profilePhoto"><div class="avatar" id="avatar">RR</div><span>Change photo</span><input id="profilePhoto" type="file" accept="image/png,image/jpeg,image/webp"></label><div><p class="eyebrow">RARE RABBIT MEMBER</p><h1 id="profileHeading">My Profile</h1><p>Manage your personal information, address, preferences, and orders.</p></div></section>
+    <form id="profileForm"><section class="profileSection"><h2>Personal information</h2><div class="formGrid"><label>Full name<input id="name" required></label><label>Email<input id="email" type="email" required></label><label>Phone<input id="phone" type="tel" required></label><label>Date of birth<input id="birthDate" type="date"></label></div></section>
+      <section class="profileSection"><h2>Delivery address</h2><div class="formGrid"><label>Address<input id="address" required></label><label>City<input id="city" required></label><label>State<input id="state" required></label><label>PIN code<input id="pincode" inputmode="numeric" pattern="[0-9]{6}" required></label></div></section>
+      <section class="profileSection"><h2>Shopping preferences</h2><div class="formGrid"><label>Favourite category<select id="category"><option>Shirts</option><option>T-shirts</option><option>Jackets</option><option>Trousers</option><option>Accessories</option></select></label><label>Preferred size<select id="size"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></label></div></section>
+      <div class="profileActions"><p id="saveMessage" role="status"></p><button type="submit">Save changes</button></div>
+    </form>
+    <section class="profileSection recentOrders"><h2>Recent orders</h2><div id="recentOrders"></div></section>
+  </main>
+  <script>fetch("header.html").then(response => response.text()).then(html => { document.getElementById("header").innerHTML = html; if (window.initHeaderProfile) window.initHeaderProfile(); });</script><script src="headerProfile.js"></script><script src="profile.js"></script>
+</body>
+</html>

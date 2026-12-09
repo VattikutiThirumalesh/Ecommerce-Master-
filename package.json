@@ -1,0 +1,14 @@
+{
+  "name": "rare-rabbit-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rare Rabbit men's fashion storefront and local commerce API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,79 @@
+
+#orderContainer
+{
+    font-family: 'Lato', sans-serif;
+    width: 80%;
+    padding-top: 250px;
+    padding-bottom: 150px;
+    margin: auto;
+    text-align: center;
+}
+#orderContainer i
+{
+    color: rgb(5, 187, 5);
+    padding-bottom: 30px;
+    font-size: 10em;
+}
+#aboutCheck p
+{
+    font-weight: 100;
+    letter-spacing: 1px;
+}
+#aboutCheck h1
+{
+    letter-spacing: 1px;
+    word-spacing: 1px;
+}
+#orderStatus
+{
+    max-width: 760px;
+    margin: 28px auto 0;
+    padding: 22px;
+    text-align: left;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 1px 2px 6px 2px rgb(219, 219, 219);
+    line-height: 1.6;
+}
+.statusTrack
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 22px;
+    text-align: center;
+    font-size: 13px;
+}
+.statusTrack span
+{
+    padding-top: 10px;
+    border-top: 3px solid #d4d4d4;
+    color: #777;
+}
+.statusTrack span.active
+{
+    border-color: rgb(5, 187, 5);
+    color: rgb(5, 130, 5);
+    font-weight: 700;
+}
+
+/* ----------------------------- MEDIA QUERY --------------------------- */
+
+@media(max-width: 700px)
+{
+    #orderContainer i
+    {
+        font-size: 8em;
+        padding-bottom: 30px;
+    }
+    h1
+    {
+        font-size: 18px;
+    }
+    p
+    {
+        font-size: 15px;
+    }
+    #orderStatus { padding: 16px; font-size: 14px; }
+    .statusTrack { grid-template-columns: 1fr 1fr; gap: 12px; }
+}

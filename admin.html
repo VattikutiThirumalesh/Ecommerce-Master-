@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rare Rabbit | Merchant Console</title><link rel="stylesheet" href="admin.css"></head>
+<body>
+  <main class="adminShell">
+    <header><a href="index.html">← Rare Rabbit</a><h1>Merchant Console</h1><p>Manage inventory and shipment status.</p></header>
+    <section class="adminControls"><label>Admin token<input id="adminToken" type="password" value="dev-admin-token"></label><button id="refresh" type="button">Refresh data</button><span id="message" role="status"></span></section>
+    <section><h2>Inventory</h2><div class="tableWrap"><table><thead><tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Save</th></tr></thead><tbody id="products"></tbody></table></div></section>
+    <section><h2>Orders</h2><div id="orders" class="orderGrid"></div></section>
+  </main><script src="admin.js"></script>
+</body>
+</html>

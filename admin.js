@@ -1,0 +1,13 @@
+const API = "/api";
+const token = () => document.getElementById("adminToken").value.trim();
+const message = text => { document.getElementById("message").textContent = text; window.setTimeout(() => { document.getElementById("message").textContent = ""; }, 2600); };
+async function api(path, options = {}) { const response = await fetch(`${API}${path}`, { ...options, headers: { "content-type": "application/json", "x-admin-token": token(), ...(options.headers || {}) } }); if (!response.ok) throw new Error((await response.json()).error || "Request failed"); return response.json(); }
+async function load() {
+  const [products, orders] = await Promise.all([api("/products"), api("/orders")]);
+  document.getElementById("products").innerHTML = products.map(product => `<tr data-id="${product.id}"><td><img src="${product.preview}" alt="${product.name}">${product.name}</td><td><input data-field="category" value="${product.category}"></td><td><input data-field="price" type="number" min="0" value="${product.price}"></td><td><input data-field="stock" type="number" min="0" value="${product.stock}"></td><td><button type="button" data-save>Save</button></td></tr>`).join("");
+  document.querySelectorAll("[data-save]").forEach(button => button.addEventListener("click", async () => { const row = button.closest("tr"); const payload = {}; row.querySelectorAll("[data-field]").forEach(input => { payload[input.dataset.field] = input.type === "number" ? Number(input.value) : input.value; }); await api(`/products/${row.dataset.id}`, { method: "PATCH", body: JSON.stringify(payload) }); message("Inventory updated"); }));
+  document.getElementById("orders").innerHTML = orders.map(order => `<article class="orderCard"><h3>${order.id}</h3><p>${order.customer.name} · ${order.customer.email || "No email"}</p><p>${order.items.map(item => `${item.name} × ${item.quantity}`).join("<br>")}</p><p>Total: $${Number(order.total).toFixed(2)} · ${order.payment.method.toUpperCase()}</p><select data-order="${order.id}">${["Order placed", "Processing", "Shipped", "Out for delivery", "Delivered", "Cancelled"].map(status => `<option ${status === order.status ? "selected" : ""}>${status}</option>`).join("")}</select></article>`).join("") || "<p>No orders yet.</p>";
+  document.querySelectorAll("[data-order]").forEach(select => select.addEventListener("change", async () => { await api(`/orders/${select.dataset.order}`, { method: "PATCH", body: JSON.stringify({ status: select.value }) }); message("Shipment status updated"); }));
+}
+document.getElementById("refresh").addEventListener("click", () => load().catch(error => message(error.message)));
+load().catch(error => message(`${error.message}. Start the backend first.`));

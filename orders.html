@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Orders | Rare Rabbit</title><link rel="stylesheet" href="css/orders.css">
+  <link href="https://fonts.googleapis.com/css?family=Lato&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="header"></div>
+  <main id="ordersPage"><h1>My Orders</h1><div id="ordersList"></div></main>
+  <script>
+    fetch("header.html").then(response => response.text()).then(html => { document.getElementById("header").innerHTML = html; });
+  </script>
+  <script src="orders.js"></script><script src="headerProfile.js"></script>
+</body>
+</html>
