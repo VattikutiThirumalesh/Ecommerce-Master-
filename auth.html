@@ -1,5 +1,14 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sign in | Rare Rabbit</title><link rel="stylesheet" href="auth.css"><script src="https://accounts.google.com/gsi/client" async defer></script></head>
-<body><main class="authShell"><a class="back" href="index.html">← Rare Rabbit</a><section class="authCard"><div class="authBrand"><span class="rabbit">◆</span><h1>Rare Rabbit</h1><p>Premium American menswear.</p></div><div class="tabs"><button id="loginTab" class="active" type="button">Log in</button><button id="signupTab" type="button">Sign up</button></div><p id="authMessage" class="message" role="alert"></p><form id="authForm"><label id="nameField" hidden>Full name<input id="name" autocomplete="name"></label><label>Email<input id="email" type="email" autocomplete="email" required></label><label>Password<input id="password" type="password" autocomplete="current-password" minlength="8" required></label><button class="primary" type="submit" id="submitButton">Log in</button></form><div class="divider"><span>or</span></div><div id="googleButton" class="googleButton"></div><p class="privacy">Your password is hashed by the backend. Google sign-in is verified through Google Identity Services when configured.</p></section></main><script src="auth.js"></script></body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in | Rare Rabbit</title>
+    <link href="https://fonts.googleapis.com/css?family=Lato&display=swap" rel="stylesheet">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

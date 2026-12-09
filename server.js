@@ -4,6 +4,7 @@ const path = require("node:path");
 const crypto = require("node:crypto");
 
 const ROOT = __dirname;
+const DIST_DIR = path.join(ROOT, "dist");
 const PORT = Number(process.env.PORT || 3000);
 const ADMIN_TOKEN = process.env.RARE_RABBIT_ADMIN_TOKEN || "dev-admin-token";
 const GOOGLE_CLIENT_ID = process.env.GOOGLE_CLIENT_ID || "";
@@ -180,9 +181,15 @@ const server = http.createServer(async (req, res) => {
   if (req.method === "OPTIONS") return sendJson(res, 204, {});
   const url = new URL(req.url, `http://${req.headers.host || "localhost"}`);
   if (url.pathname.startsWith("/api/")) { try { return await api(req, res, url.pathname, url.searchParams); } catch (error) { return sendJson(res, 500, { error: error.message }); } }
-  const requested = decodeURIComponent(url.pathname === "/" ? "/index.html" : url.pathname);
-  const file = path.resolve(ROOT, `.${requested}`);
-  if (!file.startsWith(ROOT) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) return sendJson(res, 404, { error: "File not found" });
+  let requested;
+  try { requested = decodeURIComponent(url.pathname === "/" ? "/index.html" : url.pathname); }
+  catch (_) { return sendJson(res, 400, { error: "Invalid file path" }); }
+  const staticRoot = fs.existsSync(path.join(DIST_DIR, "index.html")) ? DIST_DIR : ROOT;
+  let file = path.resolve(staticRoot, `.${requested}`);
+  const relative = path.relative(staticRoot, file);
+  if (relative.startsWith("..") || path.isAbsolute(relative)) return sendJson(res, 404, { error: "File not found" });
+  if ((!fs.existsSync(file) || fs.statSync(file).isDirectory()) && staticRoot === DIST_DIR) file = path.join(DIST_DIR, "index.html");
+  if (!fs.existsSync(file) || fs.statSync(file).isDirectory()) return sendJson(res, 404, { error: "File not found" });
   res.writeHead(200, { "content-type": MIME[path.extname(file).toLowerCase()] || "application/octet-stream" }); fs.createReadStream(file).pipe(res);
 });
 server.listen(PORT, () => console.log(`Rare Rabbit backend running at http://localhost:${PORT}`));

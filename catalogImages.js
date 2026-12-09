@@ -33,3 +33,5 @@ const verifiedPhotoUrls = verifiedFashionPhotos.map(fashionPhotoUrl);
 function createFashionImage(index) {
   return verifiedPhotoUrls[index];
 }
+
+export { verifiedFashionPhotos, verifiedPhotoUrls, fashionPhotoUrl, createFashionImage };

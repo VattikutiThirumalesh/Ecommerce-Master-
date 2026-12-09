@@ -5,8 +5,17 @@
   "description": "Rare Rabbit men's fashion storefront and local commerce API",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "npm run build && node server.js",
+    "dev": "vite --host 0.0.0.0",
+    "api": "node server.js",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
   },
   "engines": {
     "node": ">=18"

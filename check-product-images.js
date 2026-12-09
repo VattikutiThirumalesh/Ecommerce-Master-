@@ -29,7 +29,7 @@ async function inspectUrl(url) {
 }
 
 async function main() {
-  // content.js renders the verified manifest directly: 100 premium male products.
+  // The React catalog renders the verified manifest directly: 100 premium products.
   const displayedProductUrls = manifestUrls.slice(0, 100);
   const results = [];
   for (let index = 0; index < displayedProductUrls.length; index += 12) {

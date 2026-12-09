@@ -22,9 +22,9 @@
 ![4](https://user-images.githubusercontent.com/17312616/65086779-b2efdd80-d9d0-11e9-95d5-4b1a48eafe04.png)
 # Rare Rabbit
 
-Premium men's fashion storefront with a local Node.js commerce backend.
+Premium men's fashion storefront built with React and a local Node.js commerce backend.
 
-## Run the backend
+## Run the application
 
 Requires Node.js 18 or newer:
 
@@ -32,7 +32,16 @@ Requires Node.js 18 or newer:
 npm start
 ```
 
-Open `http://localhost:3000/index.html`. The backend persists products and orders in `data/store.json`.
+This builds the React frontend and starts the backend and static web server. Open `http://localhost:3000/index.html`. The existing storefront, cart, checkout, orders, profile, sign-in, and merchant console URLs are still supported. The backend persists products and orders in `data/store.json`.
+
+For frontend development with Vite, run the API server in one terminal and the frontend in another:
+
+```bash
+npm run api
+npm run dev
+```
+
+Open the Vite URL printed in the second terminal. API requests are proxied to the local backend.
 
 Merchant console: `http://localhost:3000/admin.html`.
 
