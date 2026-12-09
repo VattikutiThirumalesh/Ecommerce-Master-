@@ -67,6 +67,10 @@ h2
 {
     color: rgb(3, 94, 94);
 }
+#mainContainer
+{
+    padding-top: 85px;
+}
 
 /* ----------------------------- MEDIA QUERY --------------------------- */
 
@@ -134,7 +138,7 @@ h2
         grid-template-columns: repeat(2, 1fr);
     }
 }
-#catalogFilters{width:90%;margin:0 auto 24px;display:flex;align-items:end;justify-content:center;gap:12px;flex-wrap:wrap;font-family:Lato,Arial,sans-serif}#catalogFilters label{display:grid;gap:5px;color:#333;font-size:13px;font-weight:700}#catalogFilters select,#catalogFilters button{min-width:145px;padding:10px;border:1px solid #d4d4d4;border-radius:4px;background:#fff;font:inherit;color:#333;transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease}#catalogFilters select:focus{outline:none;border-color:#037a7a;box-shadow:0 0 0 3px rgba(3,122,122,.13)}#catalogFilters button{cursor:pointer;background:#222;color:#fff;font-weight:700}#catalogFilters button:hover{transform:translateY(-2px);box-shadow:0 5px 12px rgba(0,0,0,.15)}#filterCount{font-size:13px;color:#666;padding:10px 2px;min-width:80px}
+#catalogFilters{width:90%;margin:0 auto 24px;display:flex;align-items:end;justify-content:center;gap:12px;flex-wrap:wrap;font-family:Lato,Arial,sans-serif}#catalogFilters label{display:grid;gap:5px;color:#333;font-size:13px;font-weight:700}#catalogFilters select,#catalogFilters input,#catalogFilters button{min-width:145px;padding:10px;border:1px solid #d4d4d4;border-radius:4px;background:#fff;font:inherit;color:#333;transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease}#catalogFilters select:focus,#catalogFilters input:focus{outline:none;border-color:#037a7a;box-shadow:0 0 0 3px rgba(3,122,122,.13)}#catalogFilters button{cursor:pointer;background:#222;color:#fff;font-weight:700}#catalogFilters button:hover{transform:translateY(-2px);box-shadow:0 5px 12px rgba(0,0,0,.15)}#filterCount{font-size:13px;color:#666;padding:10px 2px;min-width:80px}
 
 html { scroll-behavior: smooth; }
 #containerClothing, #containerAccessories { contain: layout paint; }

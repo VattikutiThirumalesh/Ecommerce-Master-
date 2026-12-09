@@ -13,10 +13,18 @@
 
 </head>
 <body>
+    <div id="header"></div>
+    <script>
+        const headerRequest = new XMLHttpRequest();
+        headerRequest.open("GET", "header.html", false);
+        headerRequest.send(null);
+        if (headerRequest.status < 200 || headerRequest.status >= 300) throw new Error("Could not load the site header.");
+        document.getElementById("header").innerHTML = headerRequest.responseText;
+    </script>
     <div id="mainContainer">
 
         <h1> men's clothing </h1>
-        <div id="catalogFilters" aria-label="Filter products"><label>Colour<select id="colorFilter"><option value="">All colours</option><option>Black</option><option>White</option><option>Navy</option><option>Red</option><option>Olive</option><option>Grey</option><option>Blue</option><option>Beige</option><option>Maroon</option><option>Mustard</option><option>Brown</option><option>Tan</option><option>Khaki</option><option>Stone</option><option>Cream</option><option>Burgundy</option><option>Denim</option><option>Pink</option><option>Indigo</option><option>Sky Blue</option><option>Light Blue</option><option>Dark Blue</option><option>Green</option></select></label><label>Size<select id="sizeFilter"><option value="">All sizes</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option></select></label><label>Brand<select id="brandFilter"><option value="">All brands</option><option>Rare Rabbit</option><option>Armani Exchange</option><option>Tommy Hilfiger</option><option>Calvin Klein</option><option>Hugo Boss</option><option>Lacoste</option><option>Levi's</option><option>Puma</option><option>Adidas</option><option>U.S. Polo Assn.</option></select></label><button id="resetFilters" type="button">Reset filters</button><span id="filterCount" role="status"></span></div>
+        <div id="catalogFilters" aria-label="Filter products"><label>Search products<input id="catalogSearch" type="search" placeholder="Search products or brands"></label><label>Colour<select id="colorFilter"><option value="">All colours</option><option>Black</option><option>White</option><option>Navy</option><option>Red</option><option>Olive</option><option>Grey</option><option>Blue</option><option>Beige</option><option>Maroon</option><option>Mustard</option><option>Brown</option><option>Tan</option><option>Khaki</option><option>Stone</option><option>Cream</option><option>Burgundy</option><option>Denim</option><option>Pink</option><option>Indigo</option><option>Sky Blue</option><option>Light Blue</option><option>Dark Blue</option><option>Green</option></select></label><label>Size<select id="sizeFilter"><option value="">All sizes</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option></select></label><label>Brand<select id="brandFilter"><option value="">All brands</option><option>Rare Rabbit</option><option>Armani Exchange</option><option>Tommy Hilfiger</option><option>Calvin Klein</option><option>Hugo Boss</option><option>Lacoste</option><option>Levi's</option><option>Puma</option><option>Adidas</option><option>U.S. Polo Assn.</option></select></label><button id="resetFilters" type="button">Reset filters</button><span id="filterCount" role="status"></span></div>
         <div id="containerClothing">
             <!-- JS rendered code -->
         </div>
@@ -26,6 +34,8 @@
             <!-- JS rendered code -->
         </div>
     </div>
+    <script src="catalogImages.js"></script>
+    <script src="content.js"></script>
+    <script src="headerProfile.js"></script>
 </body>
-<script src="content.js"></script>
 </html>

@@ -42,7 +42,7 @@
       "brand": "Hugo Boss",
       "category": "T-Shirt",
       "price": 3499,
-      "stock": 8,
+      "stock": 6,
       "preview": "https://images.pexels.com/photos/9225880/pexels-photo-9225880.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
     },
     {
@@ -114,7 +114,7 @@
       "brand": "Tommy Hilfiger",
       "category": "Oversized T-Shirt",
       "price": 1499,
-      "stock": 8,
+      "stock": 3,
       "preview": "https://images.pexels.com/photos/2451200/pexels-photo-2451200.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
     },
     {
@@ -899,9 +899,185 @@
       "price": 2999,
       "stock": 8,
       "preview": "https://images.pexels.com/photos/5037306/pexels-photo-5037306.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "watch-1",
+      "name": "Rolex Chronograph Steel Watch",
+      "brand": "Rolex",
+      "category": "Watches",
+      "price": 24999,
+      "stock": 8,
+      "preview": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=600&h=800&q=85"
+    },
+    {
+      "id": "watch-2",
+      "name": "Omega Automatic Diver Watch",
+      "brand": "Omega",
+      "category": "Watches",
+      "price": 32499,
+      "stock": 8,
+      "preview": "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=600&h=800&q=85"
+    },
+    {
+      "id": "watch-3",
+      "name": "TAG Heuer Classic Leather Watch",
+      "brand": "TAG Heuer",
+      "category": "Watches",
+      "price": 39999,
+      "stock": 8,
+      "preview": "https://images.pexels.com/photos/1697214/pexels-photo-1697214.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+    },
+    {
+      "id": "watch-4",
+      "name": "Cartier Moonphase Dress Watch",
+      "brand": "Cartier",
+      "category": "Watches",
+      "price": 47499,
+      "stock": 8,
+      "preview": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=600&h=800&q=85"
+    },
+    {
+      "id": "watch-5",
+      "name": "Breitling Pilot GMT Watch",
+      "brand": "Breitling",
+      "category": "Watches",
+      "price": 54999,
+      "stock": 8,
+      "preview": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=600&h=800&q=85"
+    },
+    {
+      "id": "watch-6",
+      "name": "Tissot Heritage Bracelet Watch",
+      "brand": "Tissot",
+      "category": "Watches",
+      "price": 62499,
+      "stock": 8,
+      "preview": "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=600&h=800&q=85"
+    },
+    {
+      "id": "watch-7",
+      "name": "Seiko Minimalist Gold Watch",
+      "brand": "Seiko",
+      "category": "Watches",
+      "price": 69999,
+      "stock": 8,
+      "preview": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&h=800&q=85"
+    },
+    {
+      "id": "watch-8",
+      "name": "Citizen Sport Titanium Watch",
+      "brand": "Citizen",
+      "category": "Watches",
+      "price": 77499,
+      "stock": 8,
+      "preview": "https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?auto=format&fit=crop&w=600&h=800&q=85"
+    },
+    {
+      "id": "watch-9",
+      "name": "Longines Luxury Blue Dial Watch",
+      "brand": "Longines",
+      "category": "Watches",
+      "price": 84999,
+      "stock": 8,
+      "preview": "https://images.unsplash.com/photo-1495857000853-fe46c8aefc30?auto=format&fit=crop&w=600&h=800&q=85"
+    },
+    {
+      "id": "watch-10",
+      "name": "Fossil Diamond Marker Watch",
+      "brand": "Fossil",
+      "category": "Watches",
+      "price": 92499,
+      "stock": 8,
+      "preview": "https://images.unsplash.com/photo-1518544801976-3e159e50e5bb?auto=format&fit=crop&w=600&h=800&q=85"
     }
   ],
-  "orders": [],
+  "orders": [
+    {
+      "id": "RR-BB4C13B4",
+      "customer": {
+        "name": "Vattikuti Thirumalesh",
+        "email": "vattikutithirumalesh249@gmail.com"
+      },
+      "address": {
+        "line": "near water tank",
+        "city": "pedamiram",
+        "state": "ANDHRA PRADESH",
+        "postalCode": "53420"
+      },
+      "items": [
+        {
+          "productId": "premium-13",
+          "name": "Tommy Hilfiger Navy Oversized T-Shirt",
+          "quantity": 1,
+          "size": "M",
+          "price": 1499,
+          "image": "https://images.pexels.com/photos/2451200/pexels-photo-2451200.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+        },
+        {
+          "productId": "premium-13",
+          "name": "Tommy Hilfiger Navy Oversized T-Shirt",
+          "quantity": 1,
+          "size": "M",
+          "price": 1499,
+          "image": "https://images.pexels.com/photos/2451200/pexels-photo-2451200.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+        },
+        {
+          "productId": "premium-13",
+          "name": "Tommy Hilfiger Navy Oversized T-Shirt",
+          "quantity": 1,
+          "size": "M",
+          "price": 1499,
+          "image": "https://images.pexels.com/photos/2451200/pexels-photo-2451200.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+        },
+        {
+          "productId": "premium-13",
+          "name": "Tommy Hilfiger Navy Oversized T-Shirt",
+          "quantity": 1,
+          "size": "M",
+          "price": 1499,
+          "image": "https://images.pexels.com/photos/2451200/pexels-photo-2451200.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+        },
+        {
+          "productId": "premium-13",
+          "name": "Tommy Hilfiger Navy Oversized T-Shirt",
+          "quantity": 1,
+          "size": "M",
+          "price": 1499,
+          "image": "https://images.pexels.com/photos/2451200/pexels-photo-2451200.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+        },
+        {
+          "productId": "premium-5",
+          "name": "Hugo Boss Olive T-Shirt",
+          "quantity": 1,
+          "size": "M",
+          "price": 3499,
+          "image": "https://images.pexels.com/photos/9225880/pexels-photo-9225880.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+        },
+        {
+          "productId": "premium-5",
+          "name": "Hugo Boss Olive T-Shirt",
+          "quantity": 1,
+          "size": "M",
+          "price": 3499,
+          "image": "https://images.pexels.com/photos/9225880/pexels-photo-9225880.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop"
+        }
+      ],
+      "total": 14493,
+      "status": "Order placed",
+      "payment": {
+        "method": "cod",
+        "status": "Pay on delivery"
+      },
+      "createdAt": "2026-12-09T08:37:14.421Z",
+      "deliveryEta": "2026-12-09T08:38:14.421Z",
+      "trackingEvents": [
+        {
+          "status": "Order placed",
+          "at": "2026-12-09T08:37:14.421Z"
+        }
+      ]
+    }
+  ],
   "users": [
     {
       "id": "user-d7d7d58b-9788-4e2b-8a80-ca1ccc2ed0c2",
@@ -910,6 +1086,14 @@
       "provider": "email",
       "passwordHash": "4b921177765db9c44ec92a935835a670:7f89298fb84b158dbdf3c9babbc812ac0f0a0fbe8ffca4403f46833c4b918901455e13aed6f55a30323968b5a71eac9b05c1b62f5cd21dd469e8bb6804c7f419",
       "createdAt": "2026-12-08T20:47:09.573Z"
+    },
+    {
+      "id": "user-5c248360-795e-421e-a4be-fcc9d3041fdf",
+      "name": "Vattikuti Thirumalesh",
+      "email": "vattikutithirumalesh249@gmail.com",
+      "provider": "email",
+      "passwordHash": "1a8aa31f9323429f7290f0a10a61db5a:86525a039caf797cc3acd0b0081ddf4f4117f14ecbffcfdbc5f403d0f3ccd5a78ed0fa3cfd9bb5b3f9f5d2baadb13f649c08eb7ebfaf7ee4943f85b91c1cede3",
+      "createdAt": "2026-12-09T08:19:35.380Z"
     }
   ]
 }
